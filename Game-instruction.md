@@ -1,4 +1,4 @@
-Starting out you have two players, player blue and player red. The red players can be controlled with the arrows and the blue players with the W-A-S-D keys.
+Starting out you have two players, player blue and player red. The red player can be controlled with the arrows and the blue player with the W-A-S-D keys.
 
 The goal of the game is that you collect all the stars to get the key to the door, then you have to go to the door together to pass the level.
 
