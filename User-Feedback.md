@@ -2,7 +2,7 @@ Saif's cousins:
 
 ⦁ Multiple backgrounds and multiple dolls would be nice
 ⦁ Different themes in the levels.
-⦁ Well lasting but that's okay
+⦁ quite hard but that's okay
 ⦁ Have fun being the first to get something
 ⦁ More backgrounds every 3 levels e.g.
 ⦁ More cooperation in the game
